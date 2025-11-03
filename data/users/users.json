@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "email": "admin@demo.com",
+      "password": "admin123",
+      "name": "Admin User",
+      "role": "admin",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "user-001",
+      "email": "user@demo.com",
+      "password": "user123",
+      "name": "Demo User",
+      "role": "user",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    }
+  ]
+}
